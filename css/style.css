@@ -7,7 +7,7 @@
 
 body {
     background-color: var(--color-bg-primary);
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: "Noto Sans", sans-serif;
 }
 
 /* Yellow Outline when Focused */
@@ -90,7 +90,10 @@ section {
     padding: 10px;
 }
 
-.about-section {
+.about-section h2 {
+}
+
+.about-section p {
 }
 
 .projects-section {
