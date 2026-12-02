@@ -10,6 +10,10 @@ body {
     font-family: "Noto Sans", sans-serif;
 }
 
+h1, h2, h3 {
+    font-weight: normal;
+}
+
 /* Yellow Outline when Focused */
 *:focus {
     outline: 3px solid var(--color-secondary);
@@ -78,26 +82,34 @@ nav a:hover {
 
 /* Grid Container (Main) */
 .main-content {
-    display: grid;
-    grid-template-columns: repeat(10, minmax(0, 1fr));
-    gap: 10px;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Content Sections */
 section {
-    grid-column: 1 / -1;
     margin: 20px 20px;
     padding: 10px;
 }
 
-.about-section h2 {
-}
+.about-section {
 
-.about-section p {
 }
 
 .projects-section {
+    
+}
 
+.projects-section img {
+    max-width: 400px;
+    margin-bottom: 0.2rem;
+    padding: 0;
+}
+
+.projects-section h3 {
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
 }
 
 .contact-section {
