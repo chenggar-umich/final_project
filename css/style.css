@@ -1,0 +1,127 @@
+:root {
+    --color-primary: #232323;
+    --color-secondary: #497597;
+    --color-bg-primary: #E8E5DA;
+    --color-bg-secondary: #FFFDF7;
+}
+
+body {
+    background-color: var(--color-bg-primary);
+    font-family: "Noto Sans", sans-serif;
+}
+
+h1, h2, h3 {
+    font-weight: normal;
+}
+
+/* Yellow Outline when Focused */
+*:focus {
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+    border-radius: 3px;
+}
+
+/* Skip to Main Default */
+.skip {
+    display: flex;
+    justify-content: center;
+}
+
+.skip a {
+    background-color: var(--color-bg-secondary);
+    color: var(--color-primary);
+    text-decoration: none;
+    position: absolute;
+    top: -1000rem;
+    padding: 0.5rem;
+    border: 2px solid var(--color-primary);
+    border-radius: 10px;
+}
+
+/* Skip to Main Focus */
+.skip a:focus {
+    top: 1rem;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    height: 5rem;
+    align-items: center;
+}
+
+header > * {
+    margin: 1.5em;
+}
+
+/* Home Logo */
+.logo-container img {
+    max-height: 2rem;
+}
+
+/* Nav Bar */
+nav ul {
+    display: flex;
+}
+
+nav li {
+    list-style: none;
+    margin: 0 0.5em;
+}
+
+nav a {
+    font-size: 1rem;
+    text-decoration: none;
+    color: var(--color-primary);
+}
+
+nav a:hover {
+    color: var(--color-secondary);
+}
+
+/* Grid Container (Main) */
+.main-content {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Content Sections */
+section {
+    margin: 20px 20px;
+    padding: 10px;
+}
+
+.about-section {
+
+}
+
+.projects-section {
+    
+}
+
+.projects-section img {
+    max-width: 400px;
+    margin-bottom: 0.2rem;
+    padding: 0;
+}
+
+.projects-section h3 {
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-section {
+    
+}
+
+/* Footer */
+.footer {
+    padding-top: 10px;
+    text-align: center;
+}
+
+footer p {
+    padding: 5px 0;
+}

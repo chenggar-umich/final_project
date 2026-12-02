@@ -4,9 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Qwitcher+Grypen:wght@400;700&display=swap" rel="stylesheet">
+    <title>chenggar</title>
 </head>
 <body>
-    
+<div class="skip"><a href="#main">Skip to Main Content</a></div>
+<header>
+    <div class=logo-container>
+      <a href="index.html">
+        <img src="images/logo_home.svg" alt="chenggar Logo">
+      </a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+</header>
+
+<main class="main-content" id="main">
+    <section class="about-section" id="about">
+        <h2>Gary Cheng</h2>
+        <p>Hi! I'm Gary, a graduate student at the University of Michigan pursuing a Master of Science in Information with a concentration in User-Centered Application Development. Building upon the technical foundation of my bachelor’s degree in Computer Science, I’m strengthening my skills in designing and developing scalable, user-centered software.</p>
+    </section>
+    <section class="projects-section" id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <img src="images/temp.png" alt="Empty white image that serves as a temporary placeholder for a project image.">
+            <h3>Project 1</h3>
+            <p></p>
+        </div>
+
+        <div class="project-card">
+            <img src="images/temp.png" alt="Empty white image that serves as a temporary placeholder for a project image.">
+            <h3>Project 2</h3>
+            <p></p>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2>Contact</h2>
+    </section>
+</main>
+<footer class="footer">
+    <p>Gary Cheng &copy; <span id="year"></span></p>
+</footer>
+<script>
+    document.getElementById("year").innerHTML = new Date().getFullYear();
+</script>
 </body>
 </html>
