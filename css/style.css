@@ -1,12 +1,35 @@
 :root {
     --color-primary: #232323;
     --color-secondary: #497597;
+    --color-bg-secondary: #FFFDF7;
     --color-bg: #E8E5DA;
 }
 
 body {
     background-color: var(--color-bg);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Skip to Main Default */
+.skip {
+    display: flex;
+    justify-content: center;
+}
+
+.skip a {
+    background-color: var(--color-bg-secondary);
+    color: var(--color-primary);
+    text-decoration: none;
+    position: absolute;
+    top: -1000rem;
+    padding: 0.5rem;
+    border: 2px solid var(--color-primary);
+    border-radius: 10px;
+}
+
+/* Skip to Main Focus */
+.skip a:focus {
+    top: 1rem;
 }
 
 /* Header */
