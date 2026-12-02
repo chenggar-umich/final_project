@@ -97,7 +97,7 @@ section {
 }
 
 .projects-section {
-    
+
 }
 
 .contact-section {
@@ -105,13 +105,11 @@ section {
 }
 
 /* Footer */
-.footer{
-    display: flex;
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    left: 0;
-    align-items: center;
-    justify-content: center;
-    height: 70px;
+.footer {
+    padding-top: 10px;
+    text-align: center;
+}
+
+footer p {
+    padding: 5px 0;
 }
