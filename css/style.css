@@ -1,37 +1,47 @@
 :root {
     --color-primary: #232323;
+    --color-secondary: #497597;
     --color-bg: #E8E5DA;
 }
 
 body {
     background-color: var(--color-bg);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 /* Header */
-header{
+header {
     display: flex;
     justify-content: space-between;
+    height: 5rem;
+    align-items: center;
+}
+
+header > * {
+    margin: 1.5em;
 }
 
 /* Home Logo */
-.logo-container {
-    margin: 1.5em;
-}
-
 .logo-container img {
-    max-width: 50%;
+    max-height: 2rem;
 }
 
-header ul {
+/* Nav Bar */
+nav ul {
     display: flex;
-    margin: 1.5em;
 }
 
-header ul li {
+nav li {
     list-style: none;
-    margin: 0.5em;
+    margin: 0 0.5em;
 }
 
-header ul li a {
+nav a {
+    font-size: 1rem;
     text-decoration: none;
+    color: var(--color-primary);
+}
+
+nav a:hover {
+    color: var(--color-secondary);
 }
