@@ -76,4 +76,39 @@ nav a:hover {
     color: var(--color-secondary);
 }
 
-/* Main */
+/* Grid Container (Main) */
+.main-content {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 10px;
+}
+
+/* Content Sections */
+section {
+    grid-column: 1 / -1;
+    margin: 20px 20px;
+    padding: 10px;
+}
+
+.about-section {
+}
+
+.projects-section {
+    
+}
+
+.contact-section {
+    
+}
+
+/* Footer */
+.footer{
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+}
