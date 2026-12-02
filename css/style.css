@@ -1,13 +1,20 @@
 :root {
     --color-primary: #232323;
     --color-secondary: #497597;
+    --color-bg-primary: #E8E5DA;
     --color-bg-secondary: #FFFDF7;
-    --color-bg: #E8E5DA;
 }
 
 body {
-    background-color: var(--color-bg);
+    background-color: var(--color-bg-primary);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Yellow Outline when Focused */
+*:focus {
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+    border-radius: 3px;
 }
 
 /* Skip to Main Default */
@@ -68,3 +75,5 @@ nav a {
 nav a:hover {
     color: var(--color-secondary);
 }
+
+/* Main */
