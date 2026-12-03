@@ -1,6 +1,7 @@
 :root {
     --color-primary: #232323;
     --color-secondary: #497597;
+    --color-tertiary: #595753;
     --color-bg-primary: #E8E5DA;
     --color-bg-secondary: #FFFDF7;
 }
@@ -10,7 +11,8 @@ body {
     font-family: "Noto Sans", sans-serif;
 }
 
-h1, h2, h3 {
+h1, h2, h3, a {
+    color: var(--color-primary);
     font-weight: normal;
 }
 
@@ -80,7 +82,7 @@ nav a:hover {
     color: var(--color-secondary);
 }
 
-/* Grid Container (Main) */
+/* Main */
 .main-content {
     display: flex;
     flex-direction: column;
@@ -88,28 +90,58 @@ nav a:hover {
 
 /* Content Sections */
 section {
+    grid-column: 1 / -1;
     margin: 20px 20px;
     padding: 10px;
+    border: none;
 }
 
-.about-section {
-
+/* Projects */
+.project-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
-.projects-section {
-    
-}
-
-.projects-section img {
-    max-width: 400px;
-    margin-bottom: 0.2rem;
+.project-card img {
+    max-height: 300px;
+    max-width: 100%;
     padding: 0;
 }
 
-.projects-section h3 {
-    font-size: 1rem;
-    margin: 0;
+.project-info {
+    display: grid;
+    grid-template-columns: 0.8fr 0.2fr;
+    max-width: 100%;
+    margin: 0.25rem 0 1.5rem;
+    align-items: center;
+}
+
+.project-card .project-title {
+    font-size: 0.8rem;
+    margin: 0 auto 0 0;
     padding: 0;
+}
+
+.project-card .button {
+    color: var(--color-primary);
+    text-decoration: none;
+    text-align: right;
+    font-size: 0.8rem;
+}
+
+.project-card .button:hover {
+    color: var(--color-secondary);
+    text-decoration: none;
+    text-align: right;
+    font-size: 0.8rem;
+}
+
+.project-card .technologies {
+    font-size: 0.75rem;
+    margin: 0 auto 0 0;
+    padding: 0;
+    color: var(--color-tertiary);
 }
 
 .contact-section {
