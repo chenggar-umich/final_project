@@ -51,10 +51,7 @@ header {
     justify-content: space-between;
     height: 5rem;
     align-items: center;
-}
-
-header > * {
-    margin: 1.5em;
+    margin: 0 1.5em;
 }
 
 /* Home Logo */
@@ -91,27 +88,27 @@ nav a:hover {
 /* Content Sections */
 section {
     grid-column: 1 / -1;
-    margin: 20px 20px;
-    padding: 10px;
-    border: none;
+    margin: 0 1.5rem;
 }
 
 /* Projects */
 .project-card-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    grid-column: 1 / -1;
 }
 
 .project-card img {
-    max-height: 300px;
     max-width: 100%;
-    padding: 0;
 }
 
 .project-info {
     display: grid;
-    grid-template-columns: 0.8fr 0.2fr;
+    grid-template-columns: auto auto;
     max-width: 100%;
     margin: 0.25rem 0 1.5rem;
     align-items: center;
@@ -128,13 +125,11 @@ section {
     text-decoration: none;
     text-align: right;
     font-size: 0.8rem;
+    margin-left: auto;
 }
 
 .project-card .button:hover {
     color: var(--color-secondary);
-    text-decoration: none;
-    text-align: right;
-    font-size: 0.8rem;
 }
 
 .project-card .technologies {
@@ -157,3 +152,16 @@ section {
 footer p {
     padding: 5px 0;
 }
+
+@media (min-width: 768px) {
+    .project-card {
+        grid-column: span 1;
+    }
+}
+
+@media (min-width: 1024px) {
+    header, section {
+        margin: 0 3em;
+    }
+}
+
