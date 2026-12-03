@@ -91,6 +91,11 @@ section {
     margin: 0 1.5rem;
 }
 
+/* About */
+.about-section h2, p {
+    margin: 0.5em 0;
+}
+
 /* Projects */
 .project-card-container {
     display: grid;
