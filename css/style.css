@@ -250,6 +250,7 @@ section {
 .contact-icons {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     gap: 30px;
     margin: 10px 0 30px 0;
     align-items: center;
@@ -266,6 +267,10 @@ section {
 .contact-icons i {
     font-size: 28px;
     margin-right: 7px;
+}
+
+.contact-icons a:hover {
+    color: var(--color-secondary);
 }
 
 /* Footer */
@@ -290,11 +295,6 @@ section {
 .footer i {
     font-size: 14px;
     margin-left: 5px;
-}
-
-
-.contact-icons a:hover {
-    color: var(--color-secondary);
 }
 
 @media (min-width: 768px) {
