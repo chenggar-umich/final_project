@@ -9,6 +9,7 @@
 body {
     background-color: var(--color-bg-primary);
     font-family: "Noto Sans", sans-serif;
+    margin: 0 1em;
 }
 
 h1, h2, h3, a {
@@ -60,6 +61,11 @@ header {
 }
 
 /* Nav Bar */
+nav {
+    overflow: hidden;
+    position: relative;
+}
+
 nav ul {
     display: flex;
 }
@@ -99,7 +105,7 @@ section {
 /* Projects */
 .project-card-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 30px;
 }
 
@@ -160,13 +166,17 @@ footer p {
 
 @media (min-width: 768px) {
     .project-card {
-        grid-column: span 1;
+        grid-column: span 3;
     }
 }
 
 @media (min-width: 1024px) {
-    header, section {
-        margin: 0 3em;
+    .project-card {
+        grid-column: span 2;
+    }
+
+    body {
+        margin: 0 2em;
     }
 }
 
