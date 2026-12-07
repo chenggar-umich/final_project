@@ -4,6 +4,7 @@
     --color-tertiary: #595753;
     --color-bg-primary: #E8E5DA;
     --color-bg-secondary: #FFFDF7;
+    --color-bg-tertiary: #FFFFFF;
 }
 
 body {
@@ -61,9 +62,8 @@ header {
 }
 
 /* Nav Bar */
-nav {
-    overflow: hidden;
-    position: relative;
+.hideOnMobile {
+    display: none;
 }
 
 nav ul {
@@ -83,6 +83,66 @@ nav a {
 
 nav a:hover {
     color: var(--color-secondary);
+}
+
+/* Sidebar */
+.sidebar {
+    display: none;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: var(--color-bg-tertiary);
+    height: 100%;
+    width: 50%;
+    z-index: 999;
+    box-shadow: 5px 0 10px black;
+    box-sizing: border-box;
+}
+
+.sidebar ul {
+    margin: 8px 20px;
+    padding: 10px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-bg-primary);
+    border: 1px solid var(--color-tertiary);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.sidebar li {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.sidebar a {
+    padding: 10px 10px 10px 20px;
+    display: block;
+    text-align: left;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.sidebar .close-ul {
+    margin-top: 15px;
+    width: 40px;
+    height: 40px;
+    padding: 0px;
+    align-self: flex-end;
+}
+
+.sidebar .close-a {
+    display: flex;
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
 }
 
 /* Main */
@@ -167,6 +227,14 @@ footer p {
 @media (min-width: 768px) {
     .project-card {
         grid-column: span 3;
+    }
+
+    .hideOnMobile {
+        display: flex;
+    }
+
+    .hideOnNonMobile {
+        display: none;
     }
 }
 

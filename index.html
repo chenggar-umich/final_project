@@ -9,6 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Google Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     <title>chenggar</title>
 </head>
 <body>
@@ -20,11 +22,23 @@
       </a>
     </div>
     <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+        <ul>
+            <li class="hideOnMobile"><a href="#about">About</a></li>
+            <li class="hideOnMobile"><a href="#projects">Projects</a></li>
+            <li class="hideOnMobile"><a href="#contact">Contact</a></li>
+            <li class="hideOnNonMobile"><a href="#" id="menu"><i class="material-icons">menu</i></a></li>
+        </ul>
+
+        <div class="sidebar">
+            <ul class="close-ul">
+                <li class="close-li"><a href="#" class="close-a" id="close"><i class="material-icons">close</i></a></li>
+            </ul>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
     </nav>
 </header>
 
@@ -103,5 +117,6 @@
 <script>
     document.getElementById("year").innerHTML = new Date().getFullYear();
 </script>
+<script src="js/menu.js"></script>
 </body>
 </html>
