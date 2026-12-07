@@ -277,14 +277,15 @@ section {
 .footer {
     display: flex;
     flex-direction: column;
-    height: 75px;
+    height: 250px;
     padding: 20px 0;
     margin: 0;
     text-align: center;
     align-items: center;
     justify-content: center;
-    background-color: var(--color-bg-secondary);
-    color: var(--color-primary)
+    background-color: var(--color-bg);
+    color: var(--color-primary);
+    border-top: 1px solid var(--color-primary);
 }
 
 
@@ -295,6 +296,16 @@ section {
 .footer i {
     font-size: 14px;
     margin-left: 5px;
+}
+
+.background-video {
+    position: absolute;
+    object-fit: cover;
+    object-position: 100% 60%;
+    height: 290px;
+    width: 100%;
+    z-index: -1;
+    mix-blend-mode: overlay;
 }
 
 @media (min-width: 768px) {
