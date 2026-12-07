@@ -10,12 +10,17 @@
 body {
     background-color: var(--color-bg-primary);
     font-family: "Noto Sans", sans-serif;
-    margin: 0 1em;
+    margin: 0;
 }
 
 h1, h2, h3, a {
     color: var(--color-primary);
     font-weight: normal;
+}
+
+/* Header, Section */
+header, section {
+    margin: 0 1.5em;
 }
 
 /* Yellow Outline when Focused */
@@ -45,6 +50,22 @@ h1, h2, h3, a {
 /* Skip to Main Focus */
 .skip a:focus {
     top: 1rem;
+}
+
+/* Buttons */
+button {
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    padding: 0;
+    cursor: pointer;
+    outline: inherit;
+
+}
+
+button:hover {
+    color: var(--color-secondary);
 }
 
 /* Header */
@@ -98,7 +119,7 @@ nav a:hover {
     height: 100%;
     width: 50%;
     z-index: 999;
-    box-shadow: 5px 0 10px black;
+    box-shadow: 5px 0 10px var(--color-primary);
     box-sizing: border-box;
 }
 
@@ -177,6 +198,17 @@ section {
     max-width: 100%;
 }
 
+.project-card .button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-card .button i {
+    font-size: 16px;
+}
+
+
 .project-info {
     display: grid;
     grid-template-columns: auto auto;
@@ -199,6 +231,10 @@ section {
     margin-left: auto;
 }
 
+.project-info i {
+    margin-right: 3px;
+}
+
 .project-card .button:hover {
     color: var(--color-secondary);
 }
@@ -210,18 +246,55 @@ section {
     color: var(--color-tertiary);
 }
 
-.contact-section {
-    
+/* Contact */
+.contact-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin: 10px 0 30px 0;
+    align-items: center;
+}
+
+.contact-icons a {
+    display: flex;
+    color: var(--color-primary);
+    padding: 0;
+    text-decoration: none;
+    align-items: center;
+}
+
+.contact-icons i {
+    font-size: 28px;
+    margin-right: 7px;
 }
 
 /* Footer */
 .footer {
-    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 75x;
+    padding: 20px 0;
+    margin: 0;
     text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-bg-secondary);
+    color: var(--color-primary)
 }
 
-footer p {
-    padding: 5px 0;
+
+.footer p {
+    margin: 20px 0;
+}
+
+.footer i {
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+
+.contact-icons a:hover {
+    color: var(--color-secondary);
 }
 
 @media (min-width: 768px) {
@@ -243,7 +316,7 @@ footer p {
         grid-column: span 2;
     }
 
-    body {
+    header, section {
         margin: 0 2em;
     }
 }
