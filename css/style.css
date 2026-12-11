@@ -106,6 +106,29 @@ nav a:hover {
     color: var(--color-secondary);
 }
 
+/* Menu */
+#menu {
+    position: fixed;
+    top: 24px;
+    right: 1.5em;
+    z-index: 1000;
+    align-items: center;
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-tertiary);
+    border-radius: 10px;
+    text-decoration: none;
+
+}
+
+#menu i {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+}
+
 /* Sidebar */
 .sidebar {
     display: none;
@@ -151,11 +174,11 @@ nav a:hover {
 }
 
 .sidebar .close-ul {
-    margin-top: 15px;
+    margin-top: 25px;
     width: 40px;
     height: 40px;
     padding: 0px;
-    align-self: flex-end;
+    align-self: flex-start;
 }
 
 .sidebar .close-a {
