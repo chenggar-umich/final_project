@@ -5,6 +5,7 @@
     --color-bg-primary: #E8E5DA;
     --color-bg-secondary: #FFFDF7;
     --color-bg-tertiary: #FFFFFF;
+    --color-accent: #F7A078;
 }
 
 body {
@@ -13,7 +14,7 @@ body {
     margin: 0;
 }
 
-h1, h2, h3, a {
+h1, h2, h3, a, p {
     color: var(--color-primary);
     font-weight: normal;
 }
@@ -74,10 +75,6 @@ button {
 
 }
 
-button:hover {
-    color: var(--color-secondary);
-}
-
 /* Header */
 header {
     display: flex;
@@ -107,7 +104,6 @@ nav li {
 }
 
 nav a {
-
     font-size: 1rem;
     text-decoration: none;
     color: var(--color-primary);
@@ -216,7 +212,38 @@ section {
     margin: 0.5em 0;
 }
 
+/* Filter Menu */
+.filter-menu {
+    display: flex;
+    padding: 0;
+}
+
+.filter-menu ul {
+    display: flex;
+}
+
+.filter-menu li {
+    list-style: none;
+}
+
+.filter-menu button {
+    margin-right: 0.75em;
+    padding: 0.15em 0.5em;
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-tertiary);
+    border-radius: 10px;
+}
+
+.filter-menu .active-filter {
+    background-color: var(--color-secondary);
+    color: var(--color-bg-tertiary);
+}
+
 /* Projects */
+.hide {
+    display: none;
+}
+
 .project-card-container {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -329,6 +356,10 @@ section {
 .footer i {
     font-size: 14px;
     margin-left: 5px;
+}
+
+.top:hover {
+    color: var(--color-secondary);
 }
 
 .background-video {
