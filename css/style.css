@@ -215,6 +215,7 @@ section {
 /* Filter Menu */
 .filter-menu {
     display: flex;
+    flex-wrap: wrap;
     padding: 0;
 }
 
